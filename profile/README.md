@@ -6,7 +6,7 @@ certified arithmetic.
 
 **plaquette** decomposes staged transport flows on $k$-nearest neighbour cell
 graphs into gradient, curl and harmonic parts by the combinatorial Hodge theorem,
-then measures Ollivier--Ricci curvature, Bakry--\'Emery curvature, Raychaudhuri
+then measures Ollivier–Ricci curvature, Bakry–Émery curvature, Raychaudhuri
 focusing and Wilson loop holonomy on the same complex.
 
 **certnum** supplies the numerical primitives that plaquette and its CUDA back-end
